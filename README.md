@@ -45,6 +45,11 @@ at the boundaries where they break:
   code.
 - **CQ/CO assistant modifiers** at the 10% de minimis standard, which is a
   strict *greater than*: exactly 10% does not trigger the 15% reduction.
+- **RTM (Remote Therapeutic Monitoring)** under the 2026 codes: home-exercise
+  data and monthly management minutes turned into claim lines, with the
+  assistant modifier decided block by block as in CMS's own worked example.
+  Device supply is billed only when the tool is a medical device as the FDA
+  defines it.
 - **Contract math** — percentage of fee schedule, then deductible, then copay
   *or* coinsurance, never both.
 

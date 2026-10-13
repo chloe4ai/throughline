@@ -78,3 +78,17 @@ what an auditor reads and the claim is what was paid.
 - Adherence data has no billing code attached to it. RTM (remote therapeutic
   monitoring) codes 98975–98977 may change that, and that possibility should be
   priced before adherence is built out further.
+  **Update 2026-10-12:** priced. The CY2026 fee schedule added 98985 (2-15
+  days of data) and 98979 (10-19 minutes of management), so a partially
+  engaged patient now earns device supply instead of $0. `packages/billing/src/rtm.ts`
+  computes the codes from adherence events; at illustrative rates a patient
+  with 9 days of data and one 12-minute call is about $60/month. Next
+  question: what share of a real clinic's patients clear 2 days and get one
+  live call per month.
+  **Update 2026-12-19:** checked against CMS and APTA (American Physical Therapy
+  Association) sources, which changed the answer. Device supply requires a
+  medical device as the FDA defines it, and Throughline's app and SMS check-ins
+  have not been shown to be one. Until that is settled, the same patient is
+  worth only the management half, about $30/month at the same rates. So the
+  order of questions is: can the app qualify, or does the clinic pair it with a
+  device that already does; then the engagement question above.
