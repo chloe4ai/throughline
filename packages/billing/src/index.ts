@@ -4,3 +4,4 @@ export { decideModifier, DE_MINIMIS_THRESHOLD, ASSISTANT_PAYMENT_RATE, type Modi
 export { priceVisit, splitLiability, type ClaimLine, type VisitPricing, type PriceVisitInput } from './engine.js'
 export { feeSchedule, lookup, allowedPerUnit, isEvaluation, round2, type FeeScheduleEntry } from './fee-schedule.js'
 export { validateServices, validateBenefits, validatePayer } from './validate.js'
+export { priceRtmPeriod, countTransmissionDays, deviceSupplyCode, managementCodes, type RtmCode, type RtmRates, type ManagementEntry, type ManagementUnit, type RtmLine, type RtmPeriodResult, type PriceRtmPeriodInput } from './rtm.js'
